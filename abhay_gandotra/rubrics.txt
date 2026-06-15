@@ -1,4 +1,4 @@
-Rubrics for WD-CYBER-001: CyberDetective HQ Online Mystery Gaming Website
+Rubrics 
 
 1. The delivery includes index.html.
 2. The delivery includes styles.css.
