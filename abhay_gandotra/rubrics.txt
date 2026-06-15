@@ -1,0 +1,42 @@
+Rubrics for WD-CYBER-001: CyberDetective HQ Online Mystery Gaming Website
+
+1. The delivery includes index.html.
+2. The delivery includes styles.css.
+3. The delivery includes script.js.
+4. The delivery includes README.txt.
+5. The website runs by opening index.html in a browser.
+6. The home section shows CyberDetective HQ as the website name.
+7. The home section shows the exact tagline from the instruction file.
+8. The home section includes one Start Case button.
+9. The home section includes the Clue Scan feature card.
+10. The home section includes the Suspect Board feature card.
+11. The home section includes the Case Score feature card.
+12. The case lobby includes exactly three fictional case cards.
+13. The case lobby includes Case 01 named The Vanishing Arcade Token.
+14. The case lobby includes Case 02 named The Midnight Server Light.
+15. The case lobby includes Case 03 named The Locked Museum Kiosk.
+16. Each case card shows a difficulty label.
+17. Each case card shows an estimated time.
+18. Each case card shows a clue count.
+19. Each case card shows a View Case button.
+20. The case detail area shows the selected case title.
+21. The case detail area shows a Begin Investigation button.
+22. The investigation room shows a timer display starting at 03:00.
+23. The investigation room includes at least four clue cards.
+24. The investigation room includes exactly three suspect cards.
+25. The suspect panel includes Mira Lane.
+26. The suspect panel includes Dex Rowe.
+27. The suspect panel includes Jules Park.
+28. The puzzle prompt matches the prompt in the instruction file.
+29. The answer input has a visible label.
+30. The Hint button reveals the required hint text.
+31. The Submit Answer button evaluates the answer field.
+32. The answer check accepts Dex Rowe after trimming spaces.
+33. The answer check accepts Dex Rowe regardless of letter case.
+34. The result area shows Correct for the accepted answer.
+35. The result area shows Try Again for an incorrect answer.
+36. The result area includes a replay button.
+37. The how to play section includes exactly four numbered steps.
+38. The leaderboard preview shows at least five fictional player names.
+39. The delivery does not include real hacking steps.
+40. The delivery does not collect personal information.

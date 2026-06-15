@@ -1,0 +1,42 @@
+
+1. Work Type
+Create a complete specification for a static front end website prototype. The website is an online mystery game concept where players solve a fictional case by reading clue cards, comparing suspect files, entering an answer, and viewing a result.
+
+2. Technology Scope
+The worker must use HTML, CSS, and vanilla JavaScript. The prototype must not use a back end, database, external APIs, build tools, login system, payment system, multiplayer service, native mobile app, app store package, or 3D game engine.
+
+3. Website Structure
+The website must contain seven sections: Home, Case Lobby, Case Detail, Investigation Room, Result Area, How to Play, and Leaderboard Preview.
+
+4. Home Section Scope
+The home section must show CyberDetective HQ, the tagline "Solve fictional digital mysteries before the timer runs out.", one Start Case button, one explanation text block, and three feature cards named Clue Scan, Suspect Board, and Case Score.
+
+5. Case Lobby Scope
+The case lobby must include exactly three fictional case cards. The cards must be Case 01: The Vanishing Arcade Token, Case 02: The Midnight Server Light, and Case 03: The Locked Museum Kiosk. Each card must show a title, difficulty label, estimated time, clue count, and View Case button.
+
+6. Case Detail Scope
+The case detail area must show the selected case title, a short case brief, difficulty label, clue count, and Begin Investigation button. Case 01 must use the arcade prize counter brief from the instruction file.
+
+7. Investigation Room Scope
+The investigation room must show a timer starting at 03:00, at least four clue cards, exactly three suspect cards, the puzzle prompt, a visible answer label, answer input, Submit Answer button, and Hint button. The accepted answer must be Dex Rowe.
+
+8. Interaction Scope
+Start Case must move the viewer to the lobby or selected case area. View Case must show selected case detail. Begin Investigation must show the investigation room. Hint must reveal one short hint message. Submit Answer must check the answer field. Replay must clear the answer field and return to the case lobby. The answer check must trim spaces and ignore letter case.
+
+9. Result Scope
+The result area must show a Case Complete heading, score value, rank badge, correct suspect text, clue summary list, and Replay button. Correct answers must show Correct, score 1000, and Sharp Eye. Incorrect answers must show Try Again, score 0, and Case Learner.
+
+10. Visual Scope
+The interface must use a dark detective theme, neon accent highlights, card based sections, readable body text at 16 px or larger, a layout that works at 1366 px desktop width, and a layout that works at 390 px mobile width. Main buttons must remain visible without horizontal scrolling at 390 px width.
+
+11. Accessibility Scope
+Interactive buttons must have readable text. Image tags must include alt text when images are used. Form input must have a visible label. Keyboard focus must remain visible. The page title must describe the website.
+
+12. Content Boundary
+The prototype must not include real hacking steps, malware instructions, phishing instructions, password bypass instructions, real company names, real logos, gambling mechanics, loot boxes, payment prompts, personal data collection, graphic violence, mature content, copyrighted game characters, AI watermarks, or stock watermarks.
+
+13. README Scope
+README.txt must include the project name, short description, file list, local opening steps, a note that all cases are fictional, and a note that the prototype has no back end.
+
+14. Completion Standard
+The website specification is complete only when the required sections, required case content, required answer behavior, responsive layout behavior, accessibility requirements, content restrictions, and README requirements are all included.

@@ -1,0 +1,19 @@
+
+
+Project Summary:
+CyberDetective HQ is a fictional online mystery gaming website. The website asks players to enter a detective themed game flow, choose a case, review clue cards, compare suspect cards, submit an answer, and view a result state.
+
+Main Objective:
+The task is to prepare a complete specification package for a browser viewable static website prototype. The prototype must be made with HTML, CSS, and vanilla JavaScript only. It must run by opening index.html in a browser.
+
+Required Player Flow:
+1. Home area with website name, tagline, Start Case button, explanation text, and three feature cards.
+2. Case lobby with exactly three fictional case cards.
+3. Case detail area with selected case title, brief, difficulty, clue count, and Begin Investigation button.
+4. Investigation room with timer, clues, suspects, answer input, hint button, and answer submission.
+5. Result area with score, rank badge, correct suspect text, clue summary, and replay button.
+6. How to play area with exactly four numbered steps.
+7. Leaderboard preview with at least five fictional player names.
+
+Expected Worker Output:
+The worker must deliver index.html, styles.css, script.js, README.txt, and an optional local media folder only if local image placeholders or icon files are used.
